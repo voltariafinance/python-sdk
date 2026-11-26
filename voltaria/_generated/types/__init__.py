@@ -11,6 +11,44 @@ if typing.TYPE_CHECKING:
     from .account_status_enum import AccountStatusEnum
     from .available_document_categories_response import AvailableDocumentCategoriesResponse
     from .available_funding import AvailableFunding
+    from .bank_balance_snapshot_portal_response import BankBalanceSnapshotPortalResponse
+    from .bank_connection_account_response_base import BankConnectionAccountResponseBase
+    from .bank_connection_feature_enum import BankConnectionFeatureEnum
+    from .bank_connection_link_response import BankConnectionLinkResponse
+    from .bank_connection_link_status_enum import BankConnectionLinkStatusEnum
+    from .bank_connection_link_type_enum import BankConnectionLinkTypeEnum
+    from .bank_connection_portal_response import BankConnectionPortalResponse
+    from .bank_connection_status_enum import BankConnectionStatusEnum
+    from .bank_connection_status_reason_enum import BankConnectionStatusReasonEnum
+    from .bank_insight_account import BankInsightAccount
+    from .bank_insight_balance import BankInsightBalance
+    from .bank_insight_condition import BankInsightCondition
+    from .bank_insight_condition_enum import BankInsightConditionEnum
+    from .bank_insight_cost_category import BankInsightCostCategory
+    from .bank_insight_costs import BankInsightCosts
+    from .bank_insight_day_count import BankInsightDayCount
+    from .bank_insight_debt import BankInsightDebt
+    from .bank_insight_figures import BankInsightFigures
+    from .bank_insight_financial_difficulty import BankInsightFinancialDifficulty
+    from .bank_insight_frequency_enum import BankInsightFrequencyEnum
+    from .bank_insight_income import BankInsightIncome
+    from .bank_insight_income_source import BankInsightIncomeSource
+    from .bank_insight_lender import BankInsightLender
+    from .bank_insight_lowest_balance import BankInsightLowestBalance
+    from .bank_insight_marker_enum import BankInsightMarkerEnum
+    from .bank_insight_money_in import BankInsightMoneyIn
+    from .bank_insight_month import BankInsightMonth
+    from .bank_insight_outgoings import BankInsightOutgoings
+    from .bank_insight_portal_response import BankInsightPortalResponse
+    from .bank_insight_recurring import BankInsightRecurring
+    from .bank_insight_recurring_payment import BankInsightRecurringPayment
+    from .bank_insight_risk_marker import BankInsightRiskMarker
+    from .bank_report_portal_response import BankReportPortalResponse
+    from .bank_report_status_enum import BankReportStatusEnum
+    from .bank_report_type_enum import BankReportTypeEnum
+    from .bank_transaction_page_bank_transaction_portal_response import BankTransactionPageBankTransactionPortalResponse
+    from .bank_transaction_portal_response import BankTransactionPortalResponse
+    from .bank_transaction_total import BankTransactionTotal
     from .bulk_loan_item_payload import BulkLoanItemPayload
     from .bulk_loan_item_payload_amount import BulkLoanItemPayloadAmount
     from .bulk_loan_item_result import BulkLoanItemResult
@@ -74,6 +112,27 @@ if typing.TYPE_CHECKING:
     from .loan_review_request_status_enum import LoanReviewRequestStatusEnum
     from .loan_status_enum import LoanStatusEnum
     from .note_response import NoteResponse
+    from .onboarding_link_activity_response import OnboardingLinkActivityResponse
+    from .onboarding_link_actor_type_enum import OnboardingLinkActorTypeEnum
+    from .onboarding_link_cancel_reason_enum import OnboardingLinkCancelReasonEnum
+    from .onboarding_link_create_response import OnboardingLinkCreateResponse
+    from .onboarding_link_detail_response import OnboardingLinkDetailResponse
+    from .onboarding_link_event_type_enum import OnboardingLinkEventTypeEnum
+    from .onboarding_link_list_response import OnboardingLinkListResponse
+    from .onboarding_link_new_person_payload import OnboardingLinkNewPersonPayload
+    from .onboarding_link_person_type_enum import OnboardingLinkPersonTypeEnum
+    from .onboarding_link_share_method_enum import OnboardingLinkShareMethodEnum
+    from .onboarding_link_source_enum import OnboardingLinkSourceEnum
+    from .onboarding_link_state_filter_enum import OnboardingLinkStateFilterEnum
+    from .onboarding_link_status_enum import OnboardingLinkStatusEnum
+    from .onboarding_link_step_action_enum import OnboardingLinkStepActionEnum
+    from .onboarding_link_step_response import OnboardingLinkStepResponse
+    from .onboarding_link_step_status_enum import OnboardingLinkStepStatusEnum
+    from .onboarding_link_step_type_enum import OnboardingLinkStepTypeEnum
+    from .onboarding_link_summary_response import OnboardingLinkSummaryResponse
+    from .paginated_response_bank_balance_snapshot_portal_response import (
+        PaginatedResponseBankBalanceSnapshotPortalResponse,
+    )
     from .paginated_response_checklist_summary_partner_response import PaginatedResponseChecklistSummaryPartnerResponse
     from .paginated_response_client_account_response import PaginatedResponseClientAccountResponse
     from .paginated_response_client_counterparty_response import PaginatedResponseClientCounterpartyResponse
@@ -137,6 +196,44 @@ _dynamic_imports: typing.Dict[str, str] = {
     "AccountStatusEnum": ".account_status_enum",
     "AvailableDocumentCategoriesResponse": ".available_document_categories_response",
     "AvailableFunding": ".available_funding",
+    "BankBalanceSnapshotPortalResponse": ".bank_balance_snapshot_portal_response",
+    "BankConnectionAccountResponseBase": ".bank_connection_account_response_base",
+    "BankConnectionFeatureEnum": ".bank_connection_feature_enum",
+    "BankConnectionLinkResponse": ".bank_connection_link_response",
+    "BankConnectionLinkStatusEnum": ".bank_connection_link_status_enum",
+    "BankConnectionLinkTypeEnum": ".bank_connection_link_type_enum",
+    "BankConnectionPortalResponse": ".bank_connection_portal_response",
+    "BankConnectionStatusEnum": ".bank_connection_status_enum",
+    "BankConnectionStatusReasonEnum": ".bank_connection_status_reason_enum",
+    "BankInsightAccount": ".bank_insight_account",
+    "BankInsightBalance": ".bank_insight_balance",
+    "BankInsightCondition": ".bank_insight_condition",
+    "BankInsightConditionEnum": ".bank_insight_condition_enum",
+    "BankInsightCostCategory": ".bank_insight_cost_category",
+    "BankInsightCosts": ".bank_insight_costs",
+    "BankInsightDayCount": ".bank_insight_day_count",
+    "BankInsightDebt": ".bank_insight_debt",
+    "BankInsightFigures": ".bank_insight_figures",
+    "BankInsightFinancialDifficulty": ".bank_insight_financial_difficulty",
+    "BankInsightFrequencyEnum": ".bank_insight_frequency_enum",
+    "BankInsightIncome": ".bank_insight_income",
+    "BankInsightIncomeSource": ".bank_insight_income_source",
+    "BankInsightLender": ".bank_insight_lender",
+    "BankInsightLowestBalance": ".bank_insight_lowest_balance",
+    "BankInsightMarkerEnum": ".bank_insight_marker_enum",
+    "BankInsightMoneyIn": ".bank_insight_money_in",
+    "BankInsightMonth": ".bank_insight_month",
+    "BankInsightOutgoings": ".bank_insight_outgoings",
+    "BankInsightPortalResponse": ".bank_insight_portal_response",
+    "BankInsightRecurring": ".bank_insight_recurring",
+    "BankInsightRecurringPayment": ".bank_insight_recurring_payment",
+    "BankInsightRiskMarker": ".bank_insight_risk_marker",
+    "BankReportPortalResponse": ".bank_report_portal_response",
+    "BankReportStatusEnum": ".bank_report_status_enum",
+    "BankReportTypeEnum": ".bank_report_type_enum",
+    "BankTransactionPageBankTransactionPortalResponse": ".bank_transaction_page_bank_transaction_portal_response",
+    "BankTransactionPortalResponse": ".bank_transaction_portal_response",
+    "BankTransactionTotal": ".bank_transaction_total",
     "BulkLoanItemPayload": ".bulk_loan_item_payload",
     "BulkLoanItemPayloadAmount": ".bulk_loan_item_payload_amount",
     "BulkLoanItemResult": ".bulk_loan_item_result",
@@ -200,6 +297,25 @@ _dynamic_imports: typing.Dict[str, str] = {
     "LoanReviewRequestStatusEnum": ".loan_review_request_status_enum",
     "LoanStatusEnum": ".loan_status_enum",
     "NoteResponse": ".note_response",
+    "OnboardingLinkActivityResponse": ".onboarding_link_activity_response",
+    "OnboardingLinkActorTypeEnum": ".onboarding_link_actor_type_enum",
+    "OnboardingLinkCancelReasonEnum": ".onboarding_link_cancel_reason_enum",
+    "OnboardingLinkCreateResponse": ".onboarding_link_create_response",
+    "OnboardingLinkDetailResponse": ".onboarding_link_detail_response",
+    "OnboardingLinkEventTypeEnum": ".onboarding_link_event_type_enum",
+    "OnboardingLinkListResponse": ".onboarding_link_list_response",
+    "OnboardingLinkNewPersonPayload": ".onboarding_link_new_person_payload",
+    "OnboardingLinkPersonTypeEnum": ".onboarding_link_person_type_enum",
+    "OnboardingLinkShareMethodEnum": ".onboarding_link_share_method_enum",
+    "OnboardingLinkSourceEnum": ".onboarding_link_source_enum",
+    "OnboardingLinkStateFilterEnum": ".onboarding_link_state_filter_enum",
+    "OnboardingLinkStatusEnum": ".onboarding_link_status_enum",
+    "OnboardingLinkStepActionEnum": ".onboarding_link_step_action_enum",
+    "OnboardingLinkStepResponse": ".onboarding_link_step_response",
+    "OnboardingLinkStepStatusEnum": ".onboarding_link_step_status_enum",
+    "OnboardingLinkStepTypeEnum": ".onboarding_link_step_type_enum",
+    "OnboardingLinkSummaryResponse": ".onboarding_link_summary_response",
+    "PaginatedResponseBankBalanceSnapshotPortalResponse": ".paginated_response_bank_balance_snapshot_portal_response",
     "PaginatedResponseChecklistSummaryPartnerResponse": ".paginated_response_checklist_summary_partner_response",
     "PaginatedResponseClientAccountResponse": ".paginated_response_client_account_response",
     "PaginatedResponseClientCounterpartyResponse": ".paginated_response_client_counterparty_response",
@@ -281,6 +397,44 @@ __all__ = [
     "AccountStatusEnum",
     "AvailableDocumentCategoriesResponse",
     "AvailableFunding",
+    "BankBalanceSnapshotPortalResponse",
+    "BankConnectionAccountResponseBase",
+    "BankConnectionFeatureEnum",
+    "BankConnectionLinkResponse",
+    "BankConnectionLinkStatusEnum",
+    "BankConnectionLinkTypeEnum",
+    "BankConnectionPortalResponse",
+    "BankConnectionStatusEnum",
+    "BankConnectionStatusReasonEnum",
+    "BankInsightAccount",
+    "BankInsightBalance",
+    "BankInsightCondition",
+    "BankInsightConditionEnum",
+    "BankInsightCostCategory",
+    "BankInsightCosts",
+    "BankInsightDayCount",
+    "BankInsightDebt",
+    "BankInsightFigures",
+    "BankInsightFinancialDifficulty",
+    "BankInsightFrequencyEnum",
+    "BankInsightIncome",
+    "BankInsightIncomeSource",
+    "BankInsightLender",
+    "BankInsightLowestBalance",
+    "BankInsightMarkerEnum",
+    "BankInsightMoneyIn",
+    "BankInsightMonth",
+    "BankInsightOutgoings",
+    "BankInsightPortalResponse",
+    "BankInsightRecurring",
+    "BankInsightRecurringPayment",
+    "BankInsightRiskMarker",
+    "BankReportPortalResponse",
+    "BankReportStatusEnum",
+    "BankReportTypeEnum",
+    "BankTransactionPageBankTransactionPortalResponse",
+    "BankTransactionPortalResponse",
+    "BankTransactionTotal",
     "BulkLoanItemPayload",
     "BulkLoanItemPayloadAmount",
     "BulkLoanItemResult",
@@ -344,6 +498,25 @@ __all__ = [
     "LoanReviewRequestStatusEnum",
     "LoanStatusEnum",
     "NoteResponse",
+    "OnboardingLinkActivityResponse",
+    "OnboardingLinkActorTypeEnum",
+    "OnboardingLinkCancelReasonEnum",
+    "OnboardingLinkCreateResponse",
+    "OnboardingLinkDetailResponse",
+    "OnboardingLinkEventTypeEnum",
+    "OnboardingLinkListResponse",
+    "OnboardingLinkNewPersonPayload",
+    "OnboardingLinkPersonTypeEnum",
+    "OnboardingLinkShareMethodEnum",
+    "OnboardingLinkSourceEnum",
+    "OnboardingLinkStateFilterEnum",
+    "OnboardingLinkStatusEnum",
+    "OnboardingLinkStepActionEnum",
+    "OnboardingLinkStepResponse",
+    "OnboardingLinkStepStatusEnum",
+    "OnboardingLinkStepTypeEnum",
+    "OnboardingLinkSummaryResponse",
+    "PaginatedResponseBankBalanceSnapshotPortalResponse",
     "PaginatedResponseChecklistSummaryPartnerResponse",
     "PaginatedResponseClientAccountResponse",
     "PaginatedResponseClientCounterpartyResponse",

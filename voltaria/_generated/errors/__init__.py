@@ -8,6 +8,7 @@ from importlib import import_module
 if typing.TYPE_CHECKING:
     from .bad_request_error import BadRequestError
     from .conflict_error import ConflictError
+    from .failed_dependency_error import FailedDependencyError
     from .forbidden_error import ForbiddenError
     from .internal_server_error import InternalServerError
     from .not_found_error import NotFoundError
@@ -15,6 +16,7 @@ if typing.TYPE_CHECKING:
 _dynamic_imports: typing.Dict[str, str] = {
     "BadRequestError": ".bad_request_error",
     "ConflictError": ".conflict_error",
+    "FailedDependencyError": ".failed_dependency_error",
     "ForbiddenError": ".forbidden_error",
     "InternalServerError": ".internal_server_error",
     "NotFoundError": ".not_found_error",
@@ -46,6 +48,7 @@ def __dir__():
 __all__ = [
     "BadRequestError",
     "ConflictError",
+    "FailedDependencyError",
     "ForbiddenError",
     "InternalServerError",
     "NotFoundError",

@@ -10,6 +10,7 @@ WebhookEventTypeEnum = typing.Union[
         "client.limit.updated",
         "partner.limit.updated",
         "bank_connection.updated",
+        "bank_insights.updated",
     ],
     typing.Any,
 ]

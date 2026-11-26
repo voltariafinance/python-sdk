@@ -67,6 +67,16 @@ class ClientResponse(UniversalBaseModel):
     Additional data associated with the client
     """
 
+    has_client_portal: typing.Optional[bool] = pydantic.Field(default=None)
+    """
+    Whether this client's partner has a configured client portal
+    """
+
+    onboarding_links_count: typing.Optional[int] = pydantic.Field(default=None)
+    """
+    Total number of onboarding links created for this client
+    """
+
     if IS_PYDANTIC_V2:
         model_config: typing.ClassVar[pydantic.ConfigDict] = pydantic.ConfigDict(extra="allow", frozen=True)  # type: ignore # Pydantic v2
     else:

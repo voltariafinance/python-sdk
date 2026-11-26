@@ -11,6 +11,7 @@ from .environment import VoltariaEnvironment
 
 if typing.TYPE_CHECKING:
     from .accounts.client import AccountsClient, AsyncAccountsClient
+    from .bank_connections.client import AsyncBankConnectionsClient, BankConnectionsClient
     from .clients.client import AsyncClientsClient, ClientsClient
     from .collections.client import AsyncCollectionsClient, CollectionsClient
     from .documents.client import AsyncDocumentsClient, DocumentsClient
@@ -18,6 +19,7 @@ if typing.TYPE_CHECKING:
     from .installments.client import AsyncInstallmentsClient, InstallmentsClient
     from .investors.client import AsyncInvestorsClient, InvestorsClient
     from .loans.client import AsyncLoansClient, LoansClient
+    from .onboarding_links.client import AsyncOnboardingLinksClient, OnboardingLinksClient
     from .partners.client import AsyncPartnersClient, PartnersClient
     from .recoveries.client import AsyncRecoveriesClient, RecoveriesClient
     from .repayments.client import AsyncRepaymentsClient, RepaymentsClient
@@ -105,6 +107,7 @@ class Voltaria:
         self._clients: typing.Optional[ClientsClient] = None
         self._sandbox: typing.Optional[SandboxClient] = None
         self._accounts: typing.Optional[AccountsClient] = None
+        self._bank_connections: typing.Optional[BankConnectionsClient] = None
         self._collections: typing.Optional[CollectionsClient] = None
         self._documents: typing.Optional[DocumentsClient] = None
         self._investors: typing.Optional[InvestorsClient] = None
@@ -116,6 +119,7 @@ class Voltaria:
         self._repayments: typing.Optional[RepaymentsClient] = None
         self._tasks: typing.Optional[TasksClient] = None
         self._drawdowns: typing.Optional[DrawdownsClient] = None
+        self._onboarding_links: typing.Optional[OnboardingLinksClient] = None
 
     @property
     def clients(self):
@@ -140,6 +144,14 @@ class Voltaria:
 
             self._accounts = AccountsClient(client_wrapper=self._client_wrapper)
         return self._accounts
+
+    @property
+    def bank_connections(self):
+        if self._bank_connections is None:
+            from .bank_connections.client import BankConnectionsClient  # noqa: E402
+
+            self._bank_connections = BankConnectionsClient(client_wrapper=self._client_wrapper)
+        return self._bank_connections
 
     @property
     def collections(self):
@@ -228,6 +240,14 @@ class Voltaria:
 
             self._drawdowns = DrawdownsClient(client_wrapper=self._client_wrapper)
         return self._drawdowns
+
+    @property
+    def onboarding_links(self):
+        if self._onboarding_links is None:
+            from .onboarding_links.client import OnboardingLinksClient  # noqa: E402
+
+            self._onboarding_links = OnboardingLinksClient(client_wrapper=self._client_wrapper)
+        return self._onboarding_links
 
 
 def _make_default_async_client(
@@ -330,6 +350,7 @@ class AsyncVoltaria:
         self._clients: typing.Optional[AsyncClientsClient] = None
         self._sandbox: typing.Optional[AsyncSandboxClient] = None
         self._accounts: typing.Optional[AsyncAccountsClient] = None
+        self._bank_connections: typing.Optional[AsyncBankConnectionsClient] = None
         self._collections: typing.Optional[AsyncCollectionsClient] = None
         self._documents: typing.Optional[AsyncDocumentsClient] = None
         self._investors: typing.Optional[AsyncInvestorsClient] = None
@@ -341,6 +362,7 @@ class AsyncVoltaria:
         self._repayments: typing.Optional[AsyncRepaymentsClient] = None
         self._tasks: typing.Optional[AsyncTasksClient] = None
         self._drawdowns: typing.Optional[AsyncDrawdownsClient] = None
+        self._onboarding_links: typing.Optional[AsyncOnboardingLinksClient] = None
 
     @property
     def clients(self):
@@ -365,6 +387,14 @@ class AsyncVoltaria:
 
             self._accounts = AsyncAccountsClient(client_wrapper=self._client_wrapper)
         return self._accounts
+
+    @property
+    def bank_connections(self):
+        if self._bank_connections is None:
+            from .bank_connections.client import AsyncBankConnectionsClient  # noqa: E402
+
+            self._bank_connections = AsyncBankConnectionsClient(client_wrapper=self._client_wrapper)
+        return self._bank_connections
 
     @property
     def collections(self):
@@ -453,6 +483,14 @@ class AsyncVoltaria:
 
             self._drawdowns = AsyncDrawdownsClient(client_wrapper=self._client_wrapper)
         return self._drawdowns
+
+    @property
+    def onboarding_links(self):
+        if self._onboarding_links is None:
+            from .onboarding_links.client import AsyncOnboardingLinksClient  # noqa: E402
+
+            self._onboarding_links = AsyncOnboardingLinksClient(client_wrapper=self._client_wrapper)
+        return self._onboarding_links
 
 
 def _get_base_url(*, base_url: typing.Optional[str] = None, environment: VoltariaEnvironment) -> str:
